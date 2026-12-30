@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:164E63,100:0891B2&height=220&section=header&text=Iliya%20Hoseyny&fontSize=48&fontColor=FFFFFF&fontAlignY=35&desc=Backend%20Developer%20%7C%20Computer%20Engineering%20Student&descSize=15&descAlignY=57" alt="Iliya Hoseyny" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:164E63,100:0891B2&height=220&section=header&text=Ilya%20Hosseini&fontSize=48&fontColor=FFFFFF&fontAlignY=35&desc=Backend%20Developer%20%7C%20Computer%20Engineering%20Student&descSize=15&descAlignY=57" alt="Ilya Hosseini" />
 
-<a href="https://github.com/iliyasis"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&width=440&lines=Building+logic.+Connecting+things.;Backend+Development+%26+IoT;Python+%7C+C%2B%2B+%7C+PHP;Build.+Learn.+Repeat." alt="Developer interests" /></a>
+<a href="https://github.com/iliyasis"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&width=440&lines=Building+logic.+Engineering+solutions.;Backend+Development+%26+REST+APIs;Python+%7C+C%2B%2B+%7C+PHP;Build.+Learn.+Repeat." alt="Developer interests" /></a>
 
 <a href="https://instagram.com/iliya_hoseyny"><img src="https://img.shields.io/badge/Instagram-161B22?style=flat-square&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
 <a href="https://github.com/iliyasis?tab=followers"><img src="https://img.shields.io/github/followers/iliyasis?style=flat-square&logo=github&label=Followers&color=0891B2&labelColor=161B22" alt="Followers" /></a>
@@ -14,60 +14,53 @@
 
 ```python
 class Developer:
-    name = "Iliya Hoseyny"
+    name = "Ilya Hosseini"
     education = "Computer Engineering"
     role = "Backend Developer"
-    interests = ["Backend Engineering", "Internet of Things"]
+    interests = ["Backend Engineering", "API Development"]
     languages = ["Python", "C++", "PHP"]
     frameworks = ["Django MVT", "Django REST Framework"]
 ```
-
-I am a Computer Engineering student interested in backend development and the Internet of Things. I enjoy turning ideas into software, exploring APIs, and connecting software with the physical world.
 
 ## `02` — Technology stack
 
 <div align="center">
 
-| Domain | Technologies |
-| :--- | :--- |
-| Languages | <img src="https://skillicons.dev/icons?i=python,cpp,php,html&theme=dark" alt="Python, C++, PHP, HTML" /> |
-| Backend & APIs | <img src="https://skillicons.dev/icons?i=django&theme=dark" alt="Django" /> <br/> <img src="https://img.shields.io/badge/Django_MVT-092E20?style=flat-square&logo=django" alt="Django MVT" /> <img src="https://img.shields.io/badge/Django_REST_Framework-A30000?style=flat-square" alt="DRF" /> |
-| Databases | <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite&theme=dark" alt="MongoDB, MySQL, SQLite" /> |
-| Developer tools | <img src="https://skillicons.dev/icons?i=git,github,docker,selenium&theme=dark" alt="Git, GitHub, Docker, Selenium" /> |
-| Data & visualization | <img src="https://img.shields.io/badge/NumPy-161B22?style=flat-square&logo=numpy&logoColor=4DABCF" alt="NumPy" /> <img src="https://img.shields.io/badge/Pandas-161B22?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" /> <img src="https://img.shields.io/badge/Matplotlib-161B22?style=flat-square&logoColor=white" alt="Matplotlib" /> |
-| Design | <img src="https://skillicons.dev/icons?i=ps&theme=dark" alt="Photoshop" /> |
+<sub><b>LANGUAGES & BACKEND</b></sub><br/>
+<img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logoColor=38BDF8&logo=python" alt="Python" /> <img src="https://img.shields.io/badge/C%2B%2B-161B22?style=flat-square&logoColor=38BDF8&logo=cplusplus" alt="C++" /> <img src="https://img.shields.io/badge/PHP-161B22?style=flat-square&logoColor=38BDF8&logo=php" alt="PHP" /> <img src="https://img.shields.io/badge/HTML5-161B22?style=flat-square&logoColor=38BDF8&logo=html5" alt="HTML5" /> <img src="https://img.shields.io/badge/Django-161B22?style=flat-square&logoColor=38BDF8&logo=django" alt="Django" /> <img src="https://img.shields.io/badge/Django%20REST-161B22?style=flat-square&logoColor=38BDF8&logo=django" alt="Django REST" /> 
+
+<sub><b>DATABASES & TOOLS</b></sub><br/>
+<img src="https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logoColor=38BDF8&logo=mongodb" alt="MongoDB" /> <img src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&logoColor=38BDF8&logo=mysql" alt="MySQL" /> <img src="https://img.shields.io/badge/SQLite-161B22?style=flat-square&logoColor=38BDF8&logo=sqlite" alt="SQLite" /> <img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logoColor=38BDF8&logo=git" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logoColor=38BDF8&logo=github" alt="GitHub" /> <img src="https://img.shields.io/badge/Docker-161B22?style=flat-square&logoColor=38BDF8&logo=docker" alt="Docker" /> 
+
+<sub><b>DATA & CREATIVE TOOLS</b></sub><br/>
+<img src="https://img.shields.io/badge/NumPy-161B22?style=flat-square&logoColor=38BDF8&logo=numpy" alt="NumPy" /> <img src="https://img.shields.io/badge/Pandas-161B22?style=flat-square&logoColor=38BDF8&logo=pandas" alt="Pandas" /> <img src="https://img.shields.io/badge/Matplotlib-161B22?style=flat-square&logoColor=38BDF8" alt="Matplotlib" /> <img src="https://img.shields.io/badge/Selenium-161B22?style=flat-square&logoColor=38BDF8&logo=selenium" alt="Selenium" /> <img src="https://img.shields.io/badge/Photoshop-161B22?style=flat-square&logoColor=38BDF8&logo=adobephotoshop" alt="Photoshop" /> 
 
 </div>
 
-## `03` — Areas of interest
-
-| Backend engineering | Internet of Things | Data & automation |
-| :--- | :--- | :--- |
-| REST APIs | Connected systems | Python scripting |
-| Server-side logic | Hardware–software integration | Browser automation |
-| Database-driven apps | Device communication | Data visualization |
-
-## `04` — GitHub analytics
+## `03` — Contribution streak
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=iliyasis&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=22D3EE&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
-<img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=iliyasis&theme=github-dark-blue&hide_border=true&background=0D1117&ring=38BDF8&fire=22D3EE&currStreakLabel=38BDF8" alt="Contribution streak" />
+<a href="https://github.com/iliyasis"><img width="480" src="https://streak-stats.demolab.com/?user=iliyasis&amp;theme=dark&amp;hide_border=true&amp;background=0D1117&amp;ring=22D3EE&amp;fire=38BDF8&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;currStreakLabel=38BDF8&amp;sideLabels=8B949E&amp;dates=8B949E&amp;stroke=30363D" alt="Total contributions, current streak and longest streak" /></a>
 
-<img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iliyasis&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Most used repository languages" />
+<sub><a href="https://github.com/iliyasis">View contribution history on GitHub</a></sub>
 
 </div>
 
-## `05` — Contribution activity
+## `04` — Contribution activity
 
 <div align="center">
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=iliyasis&bg_color=0D1117&color=38BDF8&line=22D3EE&point=FFFFFF&area=true&hide_border=true" alt="GitHub activity graph" />
 </div>
 
-## `06` — Achievements
+## `05` — Community & milestones
 
 <div align="center">
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=iliyasis&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=4" alt="GitHub trophies" />
+
+<a href="https://github.com/iliyasis?tab=followers"><img src="https://img.shields.io/github/followers/iliyasis?style=flat-square&logo=github&logoColor=38BDF8&label=Followers&labelColor=161B22&color=164E63" alt="Followers" /></a>
+<a href="https://github.com/iliyasis?tab=repositories"><img src="https://img.shields.io/github/stars/iliyasis?style=flat-square&logo=github&logoColor=38BDF8&label=Stars&labelColor=161B22&color=164E63" alt="GitHub stars" /></a>
+
+<a href="https://github.com/iliyasis?tab=achievements">View native GitHub achievements</a>
 
 <br/>
 
